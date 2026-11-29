@@ -1,3 +1,3 @@
 # artiomtz.github.io
 
-My personal website: [artiomtsimk.in](http://artiomtsimk.in/)
+My website: [artiomtsimk.in](http://artiomtsimk.in/)

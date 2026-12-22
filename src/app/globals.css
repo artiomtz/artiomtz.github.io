@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Brand */
+  --color-primary: rgb(139 92 246);
+  --color-primary-hover: rgb(167 139 250);
+  --color-secondary: rgb(14 125 213);
+
+  /* Backgrounds */
+  --color-bg: rgb(2 6 23);
+  --color-surface: rgb(15 23 42);
+  --color-surface-elevated: rgb(30 41 59);
+
+  /* Borders */
+  --color-border: rgb(51 65 85);
+
+  /* Text */
+  --color-text: rgb(248 250 252);
+  --color-text-muted: rgb(148 163 184);
+  --color-text-subtle: rgb(100 116 139);
+
+  /* Status */
+  --color-success: rgb(34 197 94);
+  --color-warning: rgb(245 158 11);
+  --color-danger: rgb(239 68 68);
+
+  /* Accent colors */
+  --color-accent-soft: rgb(56 180 248);
+
+  /* Skill colors */
+  --color-skill-data-strong: rgb(59 130 246);
+
+  /* Skill categories */
+  --color-skill-data: rgb(96 165 250);
+  --color-skill-cloud: rgb(160, 64, 86);
+  --color-skill-devops: rgb(52 180 163);
+
+  /* Projects */
+  --color-project-accent: rgb(76 29 149);
+
+  /* Additional text colors */
+  --color-heading: rgb(226 232 240);
+  --color-chip: rgb(203 213 225);
+
+  /* Decorative colors */
+  --color-decorative: rgb(124 58 237);
+
+  /* Hero accent and code editor colors */
+  --color-primary-soft: rgb(196 181 253);
+  --color-primary-deep: rgb(109 40 217);
+  --color-secondary-deep: rgb(3 105 161);
+  --color-code-warning: rgb(234 179 8);
+  --color-code-punctuation: rgb(250 204 21);
+  --color-code-string: rgb(74 222 128);
+  --color-code-number: rgb(251 146 60);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+  --gradient-heading: linear-gradient(to right, rgb(255 255 255), var(--color-text-muted));
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  ::selection {
+    background-color: rgb(139 92 246 / 0.3);
+  }
+}
+
+@layer utilities {
+  /* Text */
+
+  .text-main {
+    color: var(--color-text);
+  }
+
+  .text-muted {
+    color: var(--color-text-muted);
+  }
+
+  .text-subtle {
+    color: var(--color-text-subtle);
+  }
+
+  .text-primary {
+    color: var(--color-primary);
+  }
+
+  .text-primary-hover {
+    color: var(--color-primary-hover);
+  }
+
+  /* Surfaces */
+
+  .surface {
+    background-color: var(--color-surface);
+  }
+
+  .surface-elevated {
+    background-color: var(--color-surface-elevated);
+  }
+
+  /* Borders */
+
+  .border-default {
+    border-color: var(--color-border);
+  }
+
+  /* Effects */
+
+  .glass {
+    backdrop-filter: blur(12px);
+    background: rgb(15 23 42 / 0.5);
+    border: 1px solid rgb(51 65 85 / 0.5);
+  }
+
+  .text-gradient {
+    background: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+  }
+
+  .text-gradient-heading {
+    background: var(--gradient-heading);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .shadow-glow {
+    box-shadow: 0 0 20px rgb(139 92 246 / 0.15);
+  }
+
+  .transition-default {
+    transition:
+      color 200ms ease,
+      background-color 200ms ease,
+      border-color 200ms ease,
+      transform 200ms ease,
+      opacity 200ms ease,
+      box-shadow 200ms ease;
+  }
+}

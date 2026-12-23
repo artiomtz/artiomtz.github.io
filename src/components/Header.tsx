@@ -129,7 +129,7 @@ export default function Header() {
           aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={isOpen}
           aria-controls='mobile-nav'
-          className='cursor-pointer text-heading transition-colors hover:text-main md:hidden'>
+          className='cursor-pointer text-heading transition-colors hover:text-main xl:hidden'>
           {isOpen ? <X aria-hidden='true' /> : <Menu aria-hidden='true' />}
         </button>
 
@@ -142,7 +142,7 @@ export default function Header() {
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -20 }}
-              className='absolute top-full left-0 flex w-full flex-col gap-4 bg-surface/95 p-4 shadow-xl backdrop-blur-md md:hidden'>
+              className='absolute top-full left-0 flex w-full flex-col gap-4 bg-surface/95 p-4 shadow-xl backdrop-blur-md xl:hidden'>
               {NAV_LINKS.map((link) => (
                 <Link
                   key={link.to}

@@ -17,7 +17,7 @@ export default function Hero() {
     <section
       id='home'
       aria-label='Hero - Introduction'
-      className='relative flex min-h-screen items-center overflow-hidden pt-10'>
+      className='relative flex min-h-screen items-center overflow-hidden pt-28 pb-20 xl:pt-10 xl:pb-0'>
       {/* Background Decorations */}
       <div
         className='absolute top-20 right-0 -z-10 size-96 rounded-full bg-decorative/20 blur-[100px]'
